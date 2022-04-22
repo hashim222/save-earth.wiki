@@ -1,4 +1,4 @@
-Welcome to the save-earth wiki!
+# Welcome to the save-earth wiki!
 
 Hello, World! is a website for the CI Hackathon project that is based on the given theme of celebrating Earth Day 2022.
 
