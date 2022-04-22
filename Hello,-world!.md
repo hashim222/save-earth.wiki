@@ -30,7 +30,7 @@ A clickable button that's linked to 2nd HTML Page with drone footage (set as bac
 - Throw some ideas in here!
 - Current atmosphere on Mars and point out how inhospitable  (current weather on Mars API)
 - The world needs funding stations to encourage the growth of trees, especially in countries with fewer trees.
-- If we don't look after our green planet, there will be consequences such as global warming and our next generation wearing masks to even go outside.
+- If we don't look after our planet earth, there will be consequences such as global warming.
 
 ### Colour scheme & fonts
 
