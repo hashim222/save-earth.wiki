@@ -26,9 +26,9 @@ Plan B =
 
 A clickable button that's linked to 2nd HTML Page with drone footage (set as background in HTML) of amazing natural places around the world with captions appearing on screen following on from TerraForm Or... to say something like TerraCare? TerraMind? Other captions can appear stating info about on what we can do to help the planet and interesting info on facts on it's formation
 
-## TAGLINE IDEAS
+## TAGLINES - IDEAS
 - Throw some ideas in here!
-
+- Current atmosphere on Mars and point out how inhospitable  (current weather on Mars API)
 
 ### Colour scheme & fonts
 
