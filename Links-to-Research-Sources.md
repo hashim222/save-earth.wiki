@@ -1,6 +1,8 @@
 
 ### 
 https://en.wikipedia.org/wiki/Terraforming
+[ThreeJS Earth Example Spinning in Space](https://www.youtube.com/watch?v=vM8M4QloVL0)
+
 
 ### Some images to spark conversation...
 
@@ -8,7 +10,7 @@ https://en.wikipedia.org/wiki/Terraforming
 
 ![image](https://user-images.githubusercontent.com/89341297/164769443-9f528ade-61a3-447c-bb75-43341b9bf655.png)
 
-[ThreeJS Earth Example Spinning in Space](https://www.youtube.com/watch?v=vM8M4QloVL0)
+
 
 
 
