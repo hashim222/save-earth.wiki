@@ -35,7 +35,8 @@ A clickable button that's linked to 2nd HTML Page with drone footage (set as bac
 ### Wireframes
 
 ### User Stories
-
+  As a user, I'd like to grab and spin the sphere to locate another point in the location. 
+  
 ### Features & UX
 
 
