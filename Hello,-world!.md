@@ -31,6 +31,25 @@ A clickable button that's linked to 2nd HTML Page with drone footage (set as bac
 - Current atmosphere on Mars and point out how inhospitable  (current weather on Mars API)
 - The world needs funding stations to encourage the growth of trees, especially in countries with fewer trees.
 - If we don't look after our planet earth, there will be consequences such as global warming and air pollution.
+Mars
+
+- Mars’s atmosphere is only 1% as dense as Earth and contrary to our dear home, our neighbor does not have a radiation belt to protect us from solar and cosmic rays. The consequence of this lack of protection is a longer exposure to these rays which are deadly to the human body. Astronauts living on Mars would be subject to 50 times more radiation than humans living on Earth. This amount of radiation can create dangerous cancers.
+
+- It goes without saying that it is super dangerous sending humans to Mars. There are any number of things that could go wrong. People could starve, freeze, run out of oxygen or be hit with lethal doses of radiation, not to mention the global dust storms that occur on Mars for weeks on end.
+
+- The use of fossil fuels in space travel will damage the earth's environment.
+
+
+Earth
+
+- Instead of spending those trillions on Mars, we could spend them on our beautiful planet 
+
+- Our home planet is a place of incredible beauty that we can enjoy with all five of our senses, and one that we should be thankful for.
+
+- The earth is full of living things such as birds and animals unlike Mars, where we don't know whether we can change the environment because of the rough atmosphere there for living things.
+
+- We literally would not be here if it wasn’t for this amazing planet. It provides us with oxygen to breathe, water to drink, and food to eat. Our reliance on the earth also means that we’re always connected and one with the earth; remembering that we’re dependent on the simple things like air, water, and soil can be very grounding.
+
 
 ### Colour scheme & fonts
 
