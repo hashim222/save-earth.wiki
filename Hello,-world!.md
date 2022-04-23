@@ -43,7 +43,7 @@ Mars
 
 Earth
 
-- Instead of spending those trillions on Mars, we could spend them on our beautiful planet 
+- Instead of spending those trillions on Mars, we could spend them on our beautiful planet to make more beautiful.
 
 - Our home planet is a place of incredible beauty that we can enjoy with all five of our senses, and one that we should be thankful for.
 
