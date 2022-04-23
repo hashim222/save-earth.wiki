@@ -31,6 +31,7 @@ A clickable button that's linked to 2nd HTML Page with drone footage (set as bac
 - Current atmosphere on Mars and point out how inhospitable  (current weather on Mars API)
 - The world needs funding stations to encourage the growth of trees, especially in countries with fewer trees.
 - If we don't look after our planet earth, there will be consequences such as global warming and air pollution.
+
 Mars
 
 - Mars’s atmosphere is only 1% as dense as Earth and contrary to our dear home, our neighbor does not have a radiation belt to protect us from solar and cosmic rays. The consequence of this lack of protection is a longer exposure to these rays which are deadly to the human body. Astronauts living on Mars would be subject to 50 times more radiation than humans living on Earth. This amount of radiation can create dangerous cancers.
